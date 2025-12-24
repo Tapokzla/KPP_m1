@@ -1,0 +1,9 @@
+Bandyk/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+MyData.json
+.vscode/
+.idea/
